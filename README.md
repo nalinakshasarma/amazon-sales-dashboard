@@ -1,4 +1,4 @@
-# Amazon India Sales Analysis Dashboard (Excel)
+# Amazon India Sales Analysis & Dashboard (Excel)
 
 ## Author
 **Nalinaksha Sarma**
@@ -8,7 +8,7 @@ Data Analyst | Excel | SQL | Python | Power BI
 ## Project Overview
 This project focuses on analyzing Amazon India sales data using Microsoft Excel to identify sales trends, evaluate business performance, and generate actionable insights through an interactive dashboard. PivotTables, PivotCharts, slicers, and data analysis techniques were used to explore different aspects of business performance.
 
-## Dataset
+## Dataset Overview
 The analysis is based on **10,000 sales records (rows)** across **13 different parameters (columns)** between **2024 to 2026**. 
 
 ## Tools & Technologies
@@ -36,18 +36,6 @@ The project addresses four key business objectives:
 | Average Order Value | ₹15,578.99 | =average[total_sales_INR column] |
 | Profit Margin | 21% | =Total Profit/Total Sales |
 
-## Key Insights
-- Electronics & Mobiles contributed approximately ₹12.36 Crore in sales, making it the leading category.
-- 81.47% of orders were delivered, while 9.85% were returned or cancelled.
-- Amazon FBA accounted for approximately 69% of fulfillment sales.
-- Maharashtra recorded the highest sales at approximately ₹2.96 Crore, with 1,840 orders.
-- UPI generated the highest profit among payment methods, at approximately ₹1.67 Crore.
-
-## Business Recommendations
-- Investigate product quality, packaging, and customer concerns to reduce returns in Electronics & Mobiles.
-- Review cancellation patterns in Apparel & Fashion.
-- Strengthen Amazon FBA operations and maintain efficient inventory levels.
-- Maintain strong performance in Maharashtra, Karnataka, and Delhi while exploring growth opportunities in other states.
 
 ## Dashboard Preview
 
@@ -61,6 +49,19 @@ The project addresses four key business objectives:
 - Top 10 products analysis
 - Order status distribution
 - State-wise sales map and order analysis
+
+## Key Business Insights
+- Electronics & Mobiles contributed approximately ₹12.36 Crore in sales, making it the leading category.
+- 81.47% of orders were delivered, while 9.85% were returned or cancelled.
+- Amazon FBA accounted for approximately 69% of fulfillment sales.
+- Maharashtra recorded the highest sales at approximately ₹2.96 Crore, with 1,840 orders.
+- UPI generated the highest profit among payment methods, at approximately ₹1.67 Crore.
+
+## Business Recommendations
+- Investigate product quality, packaging, and customer concerns to reduce returns in Electronics & Mobiles.
+- Review cancellation patterns in Apparel & Fashion.
+- Strengthen Amazon FBA operations and maintain efficient inventory levels.
+- Maintain strong performance in Maharashtra, Karnataka, and Delhi while exploring growth opportunities in other states.
 
 ## Project Files
 - [Amazon Sales Dashboard.xlsx](dashboard/Amazon%20Sales%20Dashboard.xlsx) – Excel workbook containing the sales data, analysis worksheets, PivotTables, and interactive dashboard.
