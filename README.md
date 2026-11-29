@@ -23,8 +23,8 @@ The project addresses four key business objectives:
 4. **Payment, Fulfillment & Geographic Analysis** – Examine sales and profit by payment method, fulfillment method, and state.
 
 ## Key Performance Indicators (KPIs)
-| KPI | Result |
-|---|---:|
+| KPI | Result | Formula |
+|---|---:|---:|
 | Total Sales | ₹15.58 Crore | (=sum[Total_sales_INR column]) |
 | Total Profit | ₹3.32 Crore | (=sum[profit_INR column]) |
 | Total Orders | 10,000 | (=counta[order_ID column]) |
