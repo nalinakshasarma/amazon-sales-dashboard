@@ -60,7 +60,7 @@ The project addresses four key business objectives:
 - State-wise sales map and order analysis
 
 ## Project Files
-![Amazon Sales Dashboard.xlsx](dashboard/Amazon%20Sales%20Dashboard.xlsx) – Excel workbook containing the sales data, analysis worksheets, PivotTables, and interactive dashboard.
+- [Amazon Sales Dashboard.xlsx](dashboard/Amazon%20Sales%20Dashboard.xlsx) – Excel workbook containing the sales data, analysis worksheets, PivotTables, and interactive dashboard.
 
 ## Conclusion
 This project demonstrates practical Excel skills in data analysis, business reporting, PivotTable analysis, and interactive dashboard development. It translates raw sales data into meaningful business insights to support data-driven decision-making.
