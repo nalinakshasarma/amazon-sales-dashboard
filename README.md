@@ -1,7 +1,7 @@
 # Amazon India Sales Analysis Dashboard (Excel)
 
 ## Author
-**Nalinaksha Sarma**                                                                                           Data Analytics | Excel | SQL | Python | Power BI
+**Nalinaksha Sarma**    Data Analytics | Excel | SQL | Python | Power BI
 
 ## Project Overview
 This project focuses on analyzing Amazon India sales data using Microsoft Excel to identify sales trends, evaluate business performance, and generate actionable insights through an interactive dashboard. PivotTables, PivotCharts, slicers, and data analysis techniques were used to explore different aspects of business performance.
