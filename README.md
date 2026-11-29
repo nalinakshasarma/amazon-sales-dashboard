@@ -1,5 +1,7 @@
 # Amazon India Sales Analysis Dashboard (Excel)
 
+**Student:** Nalinaksha Sarma
+
 ## Project Overview
 This project focuses on analyzing Amazon India sales data using Microsoft Excel to identify sales trends, evaluate business performance, and generate actionable insights through an interactive dashboard.
 
@@ -23,12 +25,12 @@ The project addresses four key business objectives:
 ## Key Performance Indicators (KPIs)
 | KPI | Result |
 |---|---:|
-| Total Sales | ₹15.58 Crore |
-| Total Profit | ₹3.32 Crore |
-| Total Orders | 10,000 |
-| Total Units Sold | 24,926 |
-| Average Order Value | ₹15,578.99 |
-| Profit Margin | 21% |
+| Total Sales | ₹15.58 Crore | (=sum[Total_sales_INR column]) |
+| Total Profit | ₹3.32 Crore | (=sum[profit_INR column]) |
+| Total Orders | 10,000 | (=counta[order_ID column]) |
+| Total Units Sold | 24,926 | (=sum[quantity column]) |
+| Average Order Value | ₹15,578.99 | (=average[total_sales_INR column]) |
+| Profit Margin | 21% | (=Total Profit/Total Sales) |
 
 ## Key Insights
 - Electronics & Mobiles contributed approximately ₹12.36 Crore in sales, making it the leading category.
